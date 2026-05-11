@@ -1,0 +1,8 @@
+{
+  "name": "hushh-research",
+  "private": true,
+  "workspaces": [
+    "hushh-webapp",
+    "packages/*"
+  ]
+}
